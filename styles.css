@@ -1,0 +1,59 @@
+#container {
+    width: 100%;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4; 
+    font-family: Arial, sans-serif;
+}
+
+#input_equipo { 
+    width: 50%;
+    height: 40px;
+    border: 5px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 5px 10px;
+}
+
+
+#button_search {
+    width: 200px;
+    height: 60px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4b8acd;
+    color: white;
+    font-size: 15px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+
+#team-information {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 30px;
+    width: 60%;
+    text-align: center;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+    color: #333;
+}
+
+
+#show-info {
+    font-size: 15px;
+    color: #555;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
